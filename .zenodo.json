@@ -1,0 +1,38 @@
+{
+  "upload_type": "dataset",
+  "title": "LANGLIDE GB Engineering Catalog v1.1.1",
+  "version": "1.1.1",
+  "publication_date": "2026-12-10",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Jiangsu Langlide Optoelectronics Co., Ltd."
+    }
+  ],
+  "description": "<p>LANGLIDE GB Engineering Catalog v1.1.1: open dataset of 63 public LLD-* models (of 64 in the langlide.com catalog) published by Jiangsu Langlide Optoelectronics Co., Ltd. It contains public engineering parameters (pole height, arm, wall thickness, design wind speed, flange and anchor bolts, luminous flux, power and efficacy), the Chinese national and industry standards referenced (GB 50009, GB 50017, GB 50007, CJJ 45, JTG D81, GB 14886), product-page links and lists of free drawing files (DXF, IES LM-63, LDT, IFC4, load-calculation sheets). No prices, bills of materials or supply-scope data are included.</p><p>The data files are mirrored byte-for-byte on GitHub and Hugging Face; SHA256SUMS.txt in the repository root lists the sha256 of every file under data/.</p>",
+  "keywords": [
+    "LANGLIDE",
+    "LLD",
+    "dataset",
+    "street lighting",
+    "traffic poles",
+    "wind load",
+    "GB 50009",
+    "CJJ 45",
+    "JTG D81",
+    "engineering specifications",
+    "China standards"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://langlide.com/resources#open-dataset",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/langlide/langlide-gb-engineering-catalog",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}

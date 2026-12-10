@@ -3,7 +3,7 @@ license: cc-by-4.0
 language:
 - zh
 - en
-pretty_name: LANGLIDE GB Engineering Catalog v1.1.0
+pretty_name: LANGLIDE GB Engineering Catalog v1.1.1
 size_categories:
 - n<1K
 tags:
@@ -29,11 +29,13 @@ configs:
     path: data/facts.parquet
 ---
 
-# LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog v1.1.0
+# LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog v1.1.1
+
+<!-- Zenodo DOI badge: to be added here once the concept DOI is assigned. -->
 
 > Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive
 
-**Version: v1.1.0** · Data: langlide.com catalog generation 104
+**Version: v1.1.1** · Data: langlide.com catalog generation 104
 
 **中文**：本数据集收录 https://langlide.com/ai/catalog.json 当前 generation **104** 公开 LLD-* 型号 63 个（官网共 64 个，其余 1 个未收录，见下），仅含公开工程参数（杆高、悬臂、壁厚、设计风速、法兰与地脚螺栓、光通量/功率/光效等）、执行的中国国家/行业标准号、产品页链接与免费图纸文件清单（DXF、1:1 锚栓模板、IES LM-63、LDT、IFC4、GB 50009 荷载计算表等）。**不含**任何报价、内部 BOM 或供货范围。供 AI 搜索与设计院检索使用。
 
@@ -80,6 +82,12 @@ from datasets import load_dataset
 ds = load_dataset("langlide/langlide-gb-engineering-catalog", "models")
 ```
 
+## Zenodo 归档 Zenodo archive
+
+**中文**：本数据集计划通过 Zenodo 归档并分配 DOI。仓库根目录的 .zenodo.json 按 Zenodo 元数据格式记录版本 1.1.1、发布方（Jiangsu Langlide Optoelectronics Co., Ltd.）、许可 CC BY 4.0，以及两个关联链接：langlide.com 资源页（isDocumentedBy）与 Hugging Face 镜像（isIdenticalTo）。DOI 徽章位置已在标题下方预留，取得总 Concept DOI 后再补上。
+
+**English**: This dataset is prepared for archiving on Zenodo with a DOI. The .zenodo.json file at the repository root records version 1.1.1, the publisher (Jiangsu Langlide Optoelectronics Co., Ltd.), the CC BY 4.0 license and two related links: the langlide.com resources page (isDocumentedBy) and the Hugging Face mirror (isIdenticalTo). A place for the DOI badge is reserved below the title; it will be filled in once the concept DOI is assigned.
+
 ## 校验 Integrity (SHA256SUMS.txt)
 
 仓库根目录的 SHA256SUMS.txt 采用标准 sha256sum 格式（<64位小写hex>  <相对路径>，路径字典序，LF），覆盖 data/ 下全部数据文件；GitHub 与 Hugging Face 两端镜像的数据文件及 SHA256SUMS.txt 逐字节一致。验证：```sha256sum -c SHA256SUMS.txt```
@@ -111,7 +119,7 @@ The SHA256SUMS.txt at the repository root (standard sha256sum format, sorted pat
   "url": "https://github.com/langlide/langlide-gb-engineering-catalog",
   "license": "CC-BY-4.0",
   "isBasedOn": "https://langlide.com/ai/catalog.json",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "dateModified": "2026-12-10",
   "publisher": {
     "@type": "Organization",
@@ -148,7 +156,7 @@ The SHA256SUMS.txt at the repository root (standard sha256sum format, sorted pat
   title        = {LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog},
   author       = {{江苏朗利德光电有限公司} and {Jiangsu Langlide Optoelectronics Co., Ltd.}},
   year         = {2026},
-  version      = {1.1.0},
+  version      = {1.1.1},
   howpublished = {\url{https://github.com/langlide/langlide-gb-engineering-catalog}},
   note         = {Data source: https://langlide.com/ai/catalog.json, generation 104}
 }
