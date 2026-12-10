@@ -31,7 +31,7 @@ configs:
 
 # LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog v1.1.1
 
-<!-- Zenodo DOI badge: to be added here once the concept DOI is assigned. -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25036639.svg)](https://doi.org/10.5281/zenodo.25036639)
 
 > Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive
 
@@ -84,9 +84,9 @@ ds = load_dataset("langlide/langlide-gb-engineering-catalog", "models")
 
 ## Zenodo 归档 Zenodo archive
 
-**中文**：本数据集计划通过 Zenodo 归档并分配 DOI。仓库根目录的 .zenodo.json 按 Zenodo 元数据格式记录版本 1.1.1、发布方（Jiangsu Langlide Optoelectronics Co., Ltd.）、许可 CC BY 4.0，以及两个关联链接：langlide.com 资源页（isDocumentedBy）与 Hugging Face 镜像（isIdenticalTo）。DOI 徽章位置已在标题下方预留，取得总 Concept DOI 后再补上。
+**中文**：本数据集计划通过 Zenodo 归档并分配 DOI。仓库根目录的 .zenodo.json 按 Zenodo 元数据格式记录版本 1.1.1、发布方（Jiangsu Langlide Optoelectronics Co., Ltd.）、许可 CC BY 4.0，以及两个关联链接：langlide.com 资源页（isDocumentedBy）与 Hugging Face 镜像（isIdenticalTo）。标题下方已加上总 Concept DOI（10.5281/zenodo.25036639）徽章。
 
-**English**: This dataset is prepared for archiving on Zenodo with a DOI. The .zenodo.json file at the repository root records version 1.1.1, the publisher (Jiangsu Langlide Optoelectronics Co., Ltd.), the CC BY 4.0 license and two related links: the langlide.com resources page (isDocumentedBy) and the Hugging Face mirror (isIdenticalTo). A place for the DOI badge is reserved below the title; it will be filled in once the concept DOI is assigned.
+**English**: This dataset is prepared for archiving on Zenodo with a DOI. The .zenodo.json file at the repository root records version 1.1.1, the publisher (Jiangsu Langlide Optoelectronics Co., Ltd.), the CC BY 4.0 license and two related links: the langlide.com resources page (isDocumentedBy) and the Hugging Face mirror (isIdenticalTo). The concept DOI (10.5281/zenodo.25036639) badge is shown below the title.
 
 ## 校验 Integrity (SHA256SUMS.txt)
 
