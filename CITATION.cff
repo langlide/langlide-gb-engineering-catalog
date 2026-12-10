@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-09"
+authors:
+  - name: "江苏朗利德光电有限公司 (Jiangsu Langlide Optoelectronics Co., Ltd.)"
+    website: "https://langlide.com/"
+repository-code: "https://github.com/langlide/langlide-gb-engineering-catalog"
+url: "https://langlide.com/"
+license: CC-BY-4.0
