@@ -4,6 +4,7 @@
 
 - Metadata-only update: added .zenodo.json (Zenodo metadata, version 1.1.1) and a Zenodo section in the dataset card; CITATION.cff and the dataset card / HF title now say v1.1.1.
 - Data unchanged: the 6 files under data/ and SHA256SUMS.txt are byte-identical to v1.1.0 (catalog generation 104).
+- Added the Zenodo concept DOI badge (10.5281/zenodo.25036639) to the dataset card and the doi field to CITATION.cff, after the v1.1.1 GitHub Release was archived by Zenodo.
 
 ## v1.1.0 - 2026-12-10
 
