@@ -1,7 +1,7 @@
 {
- "generation": "102",
- "release_id": "925e4736-3ef0-5e10-8bd2-1b5f30d7ede2",
- "version": "1.0.0",
+ "generation": "104",
+ "release_id": "86233da8-a950-562d-8074-1395edf28710",
+ "version": "1.1.0",
  "source": "https://langlide.com/ai/catalog.json",
  "models": [
   {
@@ -14,7 +14,7 @@
    "standard_en": "CJJ 45 urban road lighting; GB/T 13912-2020 galvanizing; GB/T 28181 video networking",
    "url_zh": "https://langlide.com/products/ai-smart-street-lights",
    "url_en": "https://langlide.com/en/products/ai-smart-street-lights",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 8,
     "arm": 1.5,
@@ -104,7 +104,7 @@
    "standard_en": "CJJ 45 urban road lighting design; GB/T 13912-2020 galvanizing",
    "url_zh": "https://langlide.com/products/high-mast-lights",
    "url_en": "https://langlide.com/en/products/high-mast-lights",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 25,
     "wall": 10,
@@ -191,7 +191,7 @@
    "standard_en": "CJJ 45 urban road lighting design; GB/T 13912-2020 galvanizing",
    "url_zh": "https://langlide.com/products/split-ai-solar-street-lights",
    "url_en": "https://langlide.com/en/products/split-ai-solar-street-lights",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 8,
     "arm": 1.5,
@@ -280,7 +280,7 @@
    "standard_en": "CJJ 45 urban road lighting design; GB/T 13912-2020 galvanizing",
    "url_zh": "https://langlide.com/products/all-in-one-ai-solar-street-lights",
    "url_en": "https://langlide.com/en/products/all-in-one-ai-solar-street-lights",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6,
     "arm": 0.8,
@@ -369,7 +369,7 @@
    "standard_en": "CJJ 45 urban road lighting design; GB/T 13912-2020 galvanizing",
    "url_zh": "https://langlide.com/products/courtyard-lights",
    "url_en": "https://langlide.com/en/products/courtyard-lights",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 4,
     "wall": 3.5,
@@ -456,7 +456,7 @@
    "standard_en": "GB/T 13912-2020 hot-dip galvanized coatings on iron and steel",
    "url_zh": "https://langlide.com/products/telecom-towers-poles",
    "url_en": "https://langlide.com/en/products/telecom-towers-poles",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 18,
     "wall": 8,
@@ -527,7 +527,7 @@
    "standard_en": "GB/T 13912-2020 hot-dip galvanized coatings on iron and steel",
    "url_zh": "https://langlide.com/products/power-towers-poles",
    "url_en": "https://langlide.com/en/products/power-towers-poles",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 12,
     "wall": 7,
@@ -598,7 +598,7 @@
    "standard_en": "GB/T 13912-2020 hot-dip galvanized coatings on iron and steel",
    "url_zh": "https://langlide.com/products/surveillance-poles",
    "url_en": "https://langlide.com/en/products/surveillance-poles",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6,
     "arm": 2,
@@ -671,7 +671,7 @@
    "standard_en": "GB 14887 road traffic signal heads",
    "url_zh": "https://langlide.com/products/traffic-signal-lights",
    "url_en": "https://langlide.com/en/products/traffic-signal-lights",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "wind": 35,
     "steel_grade": "AL_5052",
@@ -717,7 +717,7 @@
    "standard_en": "GB 5768.2 traffic sign layout and GB/T 18833 reflective sheeting",
    "url_zh": "https://langlide.com/products/traffic-signs",
    "url_en": "https://langlide.com/en/products/traffic-signs",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "wind": 32,
     "steel_grade": "AL_3003_H24",
@@ -761,7 +761,7 @@
    "standard_en": "GB/T 13912-2020 hot-dip galvanized coatings on iron and steel",
    "url_zh": "https://langlide.com/products/traffic-sign-poles",
    "url_en": "https://langlide.com/en/products/traffic-sign-poles",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6,
     "arm": 3,
@@ -834,7 +834,7 @@
    "standard_en": "GB/T 13912-2020 hot-dip galvanized coatings on iron and steel",
    "url_zh": "https://langlide.com/products/traffic-signal-poles",
    "url_en": "https://langlide.com/en/products/traffic-signal-poles",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 7,
     "arm": 5,
@@ -907,7 +907,7 @@
    "standard_en": "GB/T 13912-2020 hot-dip galvanized coatings on iron and steel",
    "url_zh": "https://langlide.com/products/traffic-enforcement-poles",
    "url_en": "https://langlide.com/en/products/traffic-enforcement-poles",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 9,
     "arm": 6,
@@ -980,7 +980,7 @@
    "standard_en": "GA/T 508-2014 traffic countdown; Administrative Penalty Law Art. 41; GB/T 4208 IP enclosure",
    "url_zh": "https://langlide.com/products/ai-traffic-enforcement-system",
    "url_en": "https://langlide.com/en/products/ai-traffic-enforcement-system",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "wind": 35,
     "steel_grade": "SUS304",
@@ -1024,7 +1024,7 @@
    "standard_en": "GB/T 6892 wrought 6082-T6 aluminium alloy profiles; GB/T 5237 anodized finish; GB/T 4208 IP enclosure",
    "url_zh": "https://langlide.com/products/energy-poles/cylindrical-cigs",
    "url_en": "https://langlide.com/en/products/energy-poles/cylindrical-cigs",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6,
     "wall": 5,
@@ -1095,7 +1095,7 @@
    "standard_en": "GB/T 6892 wrought 6082-T6 aluminium alloy profiles; GB/T 5237 anodized finish; GB/T 4208 IP enclosure",
    "url_zh": "https://langlide.com/products/energy-poles/octagonal-mono-si",
    "url_en": "https://langlide.com/en/products/energy-poles/octagonal-mono-si",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6,
     "wall": 5,
@@ -1166,7 +1166,7 @@
    "standard_en": "Apply CJJ 45 and the applicable provisions of GB 55011 to the road layout. Check the structure, wind actions and footing under GB 55001, GB 55006, GB 50009, GB 50017 and GB 50007. Specify hot-dip galvanizing to GB/T 13912. Apply the relevant provisions of GB 39752, GB 44263 and GB/T 18487.1 to AC charging and GB/T 20234.2 to the vehicle connector. Use editions and amendments in force for the project.",
    "url_zh": "https://langlide.com/products/smart-light/sl21-campus-double-arm",
    "url_en": "https://langlide.com/en/products/smart-light/sl21-campus-double-arm",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 9,
     "arm": 1.2,
@@ -1250,7 +1250,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55024-2022, GB 50009-2012, GB 50017-2017, CJ/T 527-2018, CJJ 45-2015, GB/T 13912-2020, GB/T 40994-2021, GB/T 18487.1-2023, GB/T 20234.2-2015, GB/T 28181-2022",
    "url_zh": "https://langlide.com/products/smart-light/sl22-chamfer-blade-campus",
    "url_en": "https://langlide.com/en/products/smart-light/sl22-chamfer-blade-campus",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 9,
     "arm": 1.8,
@@ -1338,7 +1338,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012",
    "url_zh": "https://langlide.com/products/smart-light/sl23-expressway-slotted-column",
    "url_en": "https://langlide.com/en/products/smart-light/sl23-expressway-slotted-column",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 12,
     "arm": 1.6,
@@ -1422,11 +1422,11 @@
    "pillar": "lighting",
    "name_zh": "9米100瓦飞檐双臂智慧园区路灯",
    "name_en": "9 m 100 W Upturned-Eave Twin-Arm Smart Campus Light",
-   "standard_zh": "CJJ 45-2015、CJJ 89-2012、CJJ/T 307-2019、GB 55001-2021、GB 50009-2012、GB 50017-2017、GB 55003-2021、GB 50007-2011、GB 50205-2020、GB/T 13912-2020、GB/T 7000.1-2023、GB 7000.203-2013、GB/T 5700-2023、GB 50169-2016、GB/T 28181-2022",
-   "standard_en": "CJJ 45-2015, CJJ 89-2012, CJJ/T 307-2019, GB 55001-2021, GB 50009-2012, GB 50017-2017, GB 55003-2021, GB 50007-2011, GB 50205-2020, GB/T 13912-2020, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 5700-2023, GB 50169-2016, GB/T 28181-2022",
+   "standard_zh": "CJJ 45-2015、CJJ 89-2012、GB/T 40994-2021、GB 55001-2021、GB 50009-2012、GB 50017-2017、GB 55003-2021、GB 50007-2011、GB 50205-2020、GB/T 13912-2020、GB/T 7000.1-2023、GB 7000.203-2013、GB/T 5700-2023、GB 50169-2016、GB/T 28181-2022",
+   "standard_en": "CJJ 45-2015, CJJ 89-2012, GB/T 40994-2021, GB 55001-2021, GB 50009-2012, GB 50017-2017, GB 55003-2021, GB 50007-2011, GB 50205-2020, GB/T 13912-2020, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 5700-2023, GB 50169-2016, GB/T 28181-2022",
    "url_zh": "https://langlide.com/products/smart-light/upturned-eave-campus-median",
    "url_en": "https://langlide.com/en/products/smart-light/upturned-eave-campus-median",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 9,
     "arm": 2.1,
@@ -1516,7 +1516,7 @@
    "standard_en": "Specify the lowering assembly to GB/T 26943-2011 and CJ/T 457-2014. Verify structural actions and steelwork under GB 55001, GB 55006, GB 50009 and GB 50017, foundations under GB 55003 and GB 50007, and galvanizing under GB/T 13912. Apply GB/T 24969 by service-area zone, CJJ 45 at urban road interfaces and GB/T 5700 for field lighting measurements.",
    "url_zh": "https://langlide.com/products/high-mast/service-yard-20m-600w",
    "url_en": "https://langlide.com/en/products/high-mast/service-yard-20m-600w",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 20,
     "wall": 8,
@@ -1599,7 +1599,7 @@
    "standard_en": "GB 55001, GB 55003, GB 55006, GB 50009, GB 50007, GB 50017, GB/T 1591, GB/T 13912, GB/T 26943-2011, GB/T 24969, CJJ 45, JTG/T 3673-2025",
    "url_zh": "https://langlide.com/products/high-mast/interchange-35m-1600w",
    "url_en": "https://langlide.com/en/products/high-mast/interchange-35m-1600w",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 35,
     "wall": 12,
@@ -1684,7 +1684,7 @@
    "standard_en": "CJ/T 3076, GB 55001-2021",
    "url_zh": "https://langlide.com/products/high-mast/plaza-15m-450w",
    "url_en": "https://langlide.com/en/products/high-mast/plaza-15m-450w",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 15,
     "wall": 7,
@@ -1771,7 +1771,7 @@
    "standard_en": "Apply GB 55011-2021 and CJJ 45-2015 to road lighting design and CJJ 89-2012 to installation acceptance. Verify structural actions and steelwork to GB 55001-2021, GB 50009-2012 and GB 50017-2017, and foundations to GB 55003-2021. Assess galvanizing by steel thickness under GB/T 13912-2020.",
    "url_zh": "https://langlide.com/products/split-solar/ss23-cold-climate-arterial",
    "url_en": "https://langlide.com/en/products/split-solar/ss23-cold-climate-arterial",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 10,
     "arm": 1.8,
@@ -1852,7 +1852,7 @@
    "standard_en": "GB/T 24460-2025, CJJ 45-2015, GB 55011-2021, GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 50009-2012, GB 50017-2017, GB 50007-2011, GB/T 13912-2020, GB/T 4208-2017",
    "url_zh": "https://langlide.com/products/split-solar/ss24-township-road",
    "url_en": "https://langlide.com/en/products/split-solar/ss24-township-road",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 7,
     "arm": 1.2,
@@ -1939,7 +1939,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012",
    "url_zh": "https://langlide.com/products/split-solar/ss25-monsoon-reserve",
    "url_en": "https://langlide.com/en/products/split-solar/ss25-monsoon-reserve",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 8,
     "arm": 1,
@@ -2028,7 +2028,7 @@
    "standard_en": "Apply GB 55011-2021 and the applicable provisions of CJJ 45-2015 to road lighting. Check structural actions and steel design under GB 55001, GB 50009 and GB 50017. Inspect galvanizing under GB/T 13912-2020.",
    "url_zh": "https://langlide.com/products/integrated-solar/is24-dj-8m-type-iii-m",
    "url_en": "https://langlide.com/en/products/integrated-solar/is24-dj-8m-type-iii-m",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 8,
     "arm": 0.45,
@@ -2111,7 +2111,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 50009-2012, GB 50017-2017, GB 50007-2011, CJJ 45-2015, CJJ 89-2012, GB/T 24460-2025, GB/T 26849-2025, GB/T 13912-2020, GB/T 4208-2017",
    "url_zh": "https://langlide.com/products/integrated-solar/is25-yzct-6m-type-ii-m",
    "url_en": "https://langlide.com/en/products/integrated-solar/is25-yzct-6m-type-ii-m",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6,
     "arm": 0.55,
@@ -2200,7 +2200,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012, GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55008-2021, GB 50009-2012, GB 50017-2017, GB 50205-2020, GB/T 13912-2020, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 4208, GB/T 5700-2023, IEC 61215, IEC 62619, GB 50169-2016",
    "url_zh": "https://langlide.com/products/integrated-solar/is26-5m-vertical-socket",
    "url_en": "https://langlide.com/en/products/integrated-solar/is26-5m-vertical-socket",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 5,
     "arm": 0.32,
@@ -2285,7 +2285,7 @@
    "standard_en": "GB 55001 General Code for Engineering Structures, GB 50009 Load Code for the Design of Building Structures, GB 50017 Standard for Design of Steel Structures, CJJ 45 Standard for Lighting Design of Urban Roads, CJJ 89 Code for Construction and Acceptance of Urban Road Lighting Engineering, GB/T 13912 Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles, GB/T 4208 Degrees of Protection Provided by Enclosures (IP Code), GB/T 20138 Degrees of Protection Provided by Enclosures for Electrical Equipment Against External Mechanical Impacts (IK Code)",
    "url_zh": "https://langlide.com/products/garden-light/gl23-pedestrian",
    "url_en": "https://langlide.com/en/products/garden-light/gl23-pedestrian",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 3.5,
     "arm": 0.45,
@@ -2372,7 +2372,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012",
    "url_zh": "https://langlide.com/products/garden-light/gl24-campus",
    "url_en": "https://langlide.com/en/products/garden-light/gl24-campus",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 5,
     "arm": 0.35,
@@ -2461,7 +2461,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50204-2015, GB/T 13912-2020, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 4208, GB/T 20138-2023, ANSI/IES LM-63-19, GB/T 5700-2023, GB 55024-2022, GB 50169-2016",
    "url_zh": "https://langlide.com/products/garden-light/gl25-wetland-boardwalk",
    "url_en": "https://langlide.com/en/products/garden-light/gl25-wetland-boardwalk",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 3,
     "wall": 3,
@@ -2546,7 +2546,7 @@
    "standard_en": "GB 55001-2021 General Code for Engineering Structures, GB 55003-2021 General Code for Foundation Engineering of Buildings and Municipal Projects, GB 55006-2021 General Code for Steel Structures, GB 50009-2012 Load Code for the Design of Building Structures, YD/T 5131-2019 Design Specification for Steel Tower and Mast Structures for Mobile Communication Engineering, YD/T 5132-2021 Acceptance Specification for Mobile Communication Steel Tower and Mast Works, GB/T 13912-2020 Metallic Coatings — Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles — Specifications and Test Methods",
    "url_zh": "https://langlide.com/products/telecom-tower/15m-river-expressway",
    "url_en": "https://langlide.com/en/products/telecom-tower/15m-river-expressway",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 15,
     "wall": 7,
@@ -2615,7 +2615,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 50009-2012, GB 50017-2017, GB 50135-2019, GB/T 1591-2018, GB 50205-2020, GB/T 13912-2020",
    "url_zh": "https://langlide.com/products/telecom-tower/15m-river-dual-bay",
    "url_en": "https://langlide.com/en/products/telecom-tower/15m-river-dual-bay",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 15,
     "wall": 7,
@@ -2684,7 +2684,7 @@
    "standard_en": "GB 55001-2021, GB 55002-2021",
    "url_zh": "https://langlide.com/products/telecom-tower/30m-coastal-dual-platform",
    "url_en": "https://langlide.com/en/products/telecom-tower/30m-coastal-dual-platform",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 30,
     "wall": 12,
@@ -2750,12 +2750,12 @@
    "category": "telecom-tower",
    "pillar": "infrastructure",
    "name_zh": "12米站前单层贴杆天线通信单管塔",
-   "name_en": "12 m Station Forecourt Telecom Monopole with a Single Antenna Tier",
+   "name_en": "12 m Single-Tier Station Forecourt Telecom Monopole",
    "standard_zh": "GB 55001-2021、GB 50009-2012、GB 50135-2019、GB 55006-2021、GB 50017-2017、GB/T 1591、GB 50661-2011、GB 50205-2020、GB/T 13912-2020、GB 55003-2021、GB 50007-2011、GB 55008-2021、GB 50202-2018、GB 50204-2015、GB 50689-2011、GB 50169-2016",
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 50135-2019, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50202-2018, GB 50204-2015, GB 50689-2011, GB 50169-2016",
    "url_zh": "https://langlide.com/products/telecom-tower/station-forecourt-low-profile",
    "url_en": "https://langlide.com/en/products/telecom-tower/station-forecourt-low-profile",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 12,
     "arm": 0.2,
@@ -2828,7 +2828,7 @@
    "standard_en": "GB 50061-2010 (2025 revision), Design Standard for Overhead Electric Power Lines of 66 kV and Below | DL/T 646-2021, Technical Requirements for Manufacturing Steel Tubular Structures for Power Transmission and Transformation | GB/T 13912-2020, Metallic Coatings — Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles — Specifications and Test Methods",
    "url_zh": "https://langlide.com/products/power-tower/coastal-strain-pw21",
    "url_en": "https://langlide.com/en/products/power-tower/coastal-strain-pw21",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 18,
     "arm": 1.45,
@@ -2897,7 +2897,7 @@
    "standard_en": "GB 50061-2010 (2025 revision), GB 50009-2012, GB 50017-2017, GB 50007-2011, GB 55003-2021, GB 55006-2021, GB/T 1591-2018, GB/T 13912-2020, DL/T 1632-2025",
    "url_zh": "https://langlide.com/products/power-tower/coastal-double-circuit-pw22",
    "url_en": "https://langlide.com/en/products/power-tower/coastal-double-circuit-pw22",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 20,
     "arm": 1.85,
@@ -2966,7 +2966,7 @@
    "standard_en": "DL/T 646-2021, DL/T 5130-2001",
    "url_zh": "https://langlide.com/products/power-tower/urban-10kv-angle-pw23",
    "url_en": "https://langlide.com/en/products/power-tower/urban-10kv-angle-pw23",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 13.5,
     "arm": 1.2,
@@ -3039,7 +3039,7 @@
    "standard_en": "GB 55001-2021 General Code for Engineering Structures | GB 55006-2021 General Code for Steel Structures | GB 50009-2012 Load Code for the Design of Building Structures | GB 50017-2017 Standard for Design of Steel Structures | GB 50205-2020 Standard for Acceptance of Construction Quality of Steel Structures | GB/T 13912-2020 Metallic Coatings — Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles — Specifications and Test Methods",
    "url_zh": "https://langlide.com/products/monitor-pole/mp22-perimeter-l-arm",
    "url_en": "https://langlide.com/en/products/monitor-pole/mp22-perimeter-l-arm",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 5,
     "arm": 1.5,
@@ -3110,7 +3110,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 50009-2012, GB 50017-2017, GB 50007-2011, GB 50205-2020, GB/T 700-2006, GB/T 13912-2020, GA/T 652-2017",
    "url_zh": "https://langlide.com/products/monitor-pole/mp23-dual-camera",
    "url_en": "https://langlide.com/en/products/monitor-pole/mp23-dual-camera",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6,
     "arm": 2,
@@ -3183,7 +3183,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021",
    "url_zh": "https://langlide.com/products/monitor-pole/mp24-community-campus",
    "url_en": "https://langlide.com/en/products/monitor-pole/mp24-community-campus",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 4.5,
     "arm": 1,
@@ -3256,7 +3256,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 50202-2018, GB 55008-2021, GB 50204-2015, GB 50169-2016",
    "url_zh": "https://langlide.com/products/monitor-pole/arterial-flanged-cantilever",
    "url_en": "https://langlide.com/en/products/monitor-pole/arterial-flanged-cantilever",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6.5,
     "arm": 3.5,
@@ -3329,7 +3329,7 @@
    "standard_en": "GB 14887-2011 Road traffic signal lamps; GB 14886-2016 Specifications for road traffic signal setting and installation",
    "url_zh": "https://langlide.com/products/traffic-light/tl24-pedestrian-300",
    "url_en": "https://langlide.com/en/products/traffic-light/tl24-pedestrian-300",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "wind": 40,
     "steel_grade": "AL_5052",
@@ -3373,7 +3373,7 @@
    "standard_en": "GB 14887-2011, GB 14886-2016, GB/T 4208-2017",
    "url_zh": "https://langlide.com/products/traffic-light/tl25-directional-400",
    "url_en": "https://langlide.com/en/products/traffic-light/tl25-directional-400",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "steel_grade": "AL_ADC12",
     "ip": "IP65",
@@ -3413,7 +3413,7 @@
    "standard_en": "GB 14887-2011, GB 14886-2016",
    "url_zh": "https://langlide.com/products/traffic-light/tl26-full-circle-300",
    "url_en": "https://langlide.com/en/products/traffic-light/tl26-full-circle-300",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "wind": 42,
     "steel_grade": "AL_ADC12",
@@ -3455,7 +3455,7 @@
    "standard_en": "GB 14887-2011, GB 14886-2016, GB/T 4208",
    "url_zh": "https://langlide.com/products/traffic-light/ramp-entry-deep-visor",
    "url_en": "https://langlide.com/en/products/traffic-light/ramp-entry-deep-visor",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "steel_grade": "AL_ADC12",
     "ip": "IP65",
@@ -3495,7 +3495,7 @@
    "standard_en": "GB 5768.1-2025 Road traffic signs and markings — Part 1: General provisions; GB 5768.2-2022 Road traffic signs and markings — Part 2: Road traffic signs; GB/T 23827-2021 Road traffic sign plate and support; GB/T 18833-2012 Retroreflective sheeting for traffic control; GB 50009-2012 Load code for the design of building structures; GB/T 13912-2020 Hot dip galvanized coatings on fabricated iron and steel articles — Specifications and test methods",
    "url_zh": "https://langlide.com/products/traffic-sign/ts22-1500x1000",
    "url_en": "https://langlide.com/en/products/traffic-sign/ts22-1500x1000",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "wind": 32,
     "steel_grade": "AL_3003_H24",
@@ -3539,7 +3539,7 @@
    "standard_en": "GB 5768.2-2022, GB/T 23827-2021, GB/T 18833-2012, GB 55001-2021, GB 50009-2012",
    "url_zh": "https://langlide.com/products/traffic-sign/ts23-2400x1200",
    "url_en": "https://langlide.com/en/products/traffic-sign/ts23-2400x1200",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "wind": 35,
     "steel_grade": "AL_3003_H24",
@@ -3581,7 +3581,7 @@
    "standard_en": "GB 5768.1-2025, GB 5768.2-2022, GB/T 23827-2021, GB/T 18833-2012, GB/T 3880.2-2024, GB 50009-2012, GB 55001-2021, JTG D82-2009",
    "url_zh": "https://langlide.com/products/traffic-sign/ts24-1200x800",
    "url_en": "https://langlide.com/en/products/traffic-sign/ts24-1200x800",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "wind": 30,
     "steel_grade": "AL_3003_H24",
@@ -3623,7 +3623,7 @@
    "standard_en": "GB 55001-2021 General code for engineering structures; GB 55006-2021 General code for steel structures; GB 55003-2021 General code for building and municipal foundations; GB 50009-2012 Load code for the design of building structures; GB 50017-2017 Standard for design of steel structures; GB 5768.1-2025 Road traffic signs and markings — Part 1: General; GB 5768.2-2022 Road traffic signs and markings — Part 2: Road traffic signs; GB/T 23827-2021 Road traffic sign plate and support; GB/T 18833-2012 Retroreflective sheeting for traffic control; GB/T 13912-2020 Metallic coatings — Hot dip galvanized coatings on fabricated iron and steel articles — Specifications and test methods",
    "url_zh": "https://langlide.com/products/sign-pole/sp23",
    "url_en": "https://langlide.com/en/products/sign-pole/sp23",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6,
     "arm": 2.5,
@@ -3694,7 +3694,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021",
    "url_zh": "https://langlide.com/products/sign-pole/lld-st21",
    "url_en": "https://langlide.com/en/products/sign-pole/lld-st21",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6.5,
     "arm": 2,
@@ -3767,7 +3767,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55008-2021, GB 55011-2021, GB 50009-2012, GB 50017-2017, GB 50007-2011, GB 5768.2-2022, GB/T 23827-2021, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 50202-2018, GB 50204-2015",
    "url_zh": "https://langlide.com/products/sign-pole/lld-st22",
    "url_en": "https://langlide.com/en/products/sign-pole/lld-st22",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 7,
     "arm": 5.5,
@@ -3838,7 +3838,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021",
    "url_zh": "https://langlide.com/products/signal-pole/lld-gp21",
    "url_en": "https://langlide.com/en/products/signal-pole/lld-gp21",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6.5,
     "arm": 3.5,
@@ -3911,7 +3911,7 @@
    "standard_en": "GB 14886-2016, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 1591, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 50202-2018, GB 50204-2015, GB 50169-2016",
    "url_zh": "https://langlide.com/products/signal-pole/lld-gp22",
    "url_en": "https://langlide.com/en/products/signal-pole/lld-gp22",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 7,
     "arm": 5.5,
@@ -3984,7 +3984,7 @@
    "standard_en": "GB 14886-2016 Specifications for Road Traffic Signal Setting and Installation / GB 55001-2021 General Code for Engineering Structures / GB 55006-2021 General Code for Steel Structures / GB 50009-2012 Load Code for the Design of Building Structures / GB 50017-2017 Standard for Design of Steel Structures / GB 55003-2021 General Code for Foundations of Buildings and Municipal Engineering / GB/T 13912-2020 Metallic Coatings — Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles — Specifications and Test Methods",
    "url_zh": "https://langlide.com/products/signal-pole/signal-pole-sg24",
    "url_en": "https://langlide.com/en/products/signal-pole/signal-pole-sg24",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6.5,
     "arm": 4,
@@ -4055,7 +4055,7 @@
    "standard_en": "GB 55001-2021 General Code for Engineering Structures; GB 55006-2021 General Code for Steel Structures; GB 50009-2012 Load Code for the Design of Building Structures; GB 50017-2017 Standard for Design of Steel Structures; GB 50205-2020 Standard for Acceptance of Construction Quality of Steel Structures; GB/T 1591-2018 High Strength Low Alloy Structural Steels; GB/T 13912-2020 Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles — Specifications and Test Methods",
    "url_zh": "https://langlide.com/products/enforcement-pole/ep25-dual-lane",
    "url_en": "https://langlide.com/en/products/enforcement-pole/ep25-dual-lane",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 7.5,
     "arm": 5,
@@ -4126,7 +4126,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55024-2022",
    "url_zh": "https://langlide.com/products/enforcement-pole/ep26-compact-crossarm",
    "url_en": "https://langlide.com/en/products/enforcement-pole/ep26-compact-crossarm",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 8,
     "arm": 4,
@@ -4199,7 +4199,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB/T 700, GB 50661-2011, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50204-2015, GB 55024-2022, GB 50169-2016",
    "url_zh": "https://langlide.com/products/enforcement-pole/ep27-four-metre-arm",
    "url_en": "https://langlide.com/en/products/enforcement-pole/ep27-four-metre-arm",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 7,
     "arm": 4,
@@ -4272,7 +4272,7 @@
    "standard_en": "GB 14886 Specifications for Road Traffic Signal Setting and Installation, GB 14887 Road Traffic Signal Lamps, GB 25280 Road Traffic Signal Controller, GB/T 39900 General Technical Requirements for Road Traffic Signal Control Systems, GA/T 496 General Technical Specifications for Automatic Red-Light Violation Recording Systems, GB 55001 General Code for Engineering Structures, GB 50009 Load Code for the Design of Building Structures, GB 50017 Standard for Design of Steel Structures, GB/T 13912 Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles — Specifications and Test Methods",
    "url_zh": "https://langlide.com/products/ai-capture/ac23-48v-crossroads",
    "url_en": "https://langlide.com/en/products/ai-capture/ac23-48v-crossroads",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "height": 6.5,
     "arm": 3.5,
@@ -4346,7 +4346,7 @@
    "standard_en": "GB 25280-2016, GB/T 39900-2021, GA/T 527.4-2018, GB/T 20999-2017, GA/T 489-2016, GB/T 4208-2017",
    "url_zh": "https://langlide.com/products/ai-capture/ac24-six-pole-green-wave",
    "url_en": "https://langlide.com/en/products/ai-capture/ac24-six-pole-green-wave",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "steel_grade": "SUS304",
     "ip": "IP55"
@@ -4384,7 +4384,7 @@
    "standard_en": "GB 25280-2016, GA/T 508-2014",
    "url_zh": "https://langlide.com/products/ai-capture/ac25-four-pole-tidal-lane",
    "url_en": "https://langlide.com/en/products/ai-capture/ac25-four-pole-tidal-lane",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "bolt_count": 4,
     "bolt_dia": 12,
@@ -4423,12 +4423,12 @@
    "category": "ai-capture",
    "pillar": "enforcement",
    "name_zh": "三杆六通道礼让行人检测与过街信号联控机柜",
-   "name_en": "LANGLIDE Three-Pole Six-Channel Pedestrian Yield Detection and Crossing Control Cabinet",
+   "name_en": "3-Pole 6-Ch Pedestrian Crossing Control Cabinet",
    "standard_zh": "GB 25280-2016、GB 14886-2016、GB/T 28181-2022、GB 55024-2022、GB 50169-2016、GB/T 4208、GB/T 20138-2023",
    "standard_en": "GB 25280-2016, GB 14886-2016, GB/T 28181-2022, GB 55024-2022, GB 50169-2016, GB/T 4208, GB/T 20138-2023",
    "url_zh": "https://langlide.com/products/ai-capture/pedestrian-yield-crossing-control",
    "url_en": "https://langlide.com/en/products/ai-capture/pedestrian-yield-crossing-control",
-   "generation": "102",
+   "generation": "104",
    "p": {
     "bolt_count": 4,
     "bolt_dia": 12,

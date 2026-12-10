@@ -3,7 +3,7 @@ license: cc-by-4.0
 language:
 - zh
 - en
-pretty_name: LANGLIDE GB Engineering Catalog v1.0.0
+pretty_name: LANGLIDE GB Engineering Catalog v1.1.0
 size_categories:
 - n<1K
 tags:
@@ -29,26 +29,20 @@ configs:
     path: data/facts.parquet
 ---
 
-# LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog v1.0.0
+# LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog v1.1.0
 
 > Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive
 
-**Version: v1.0.0** · Data: langlide.com catalog generation 102
+**Version: v1.1.0** · Data: langlide.com catalog generation 104
 
-**中文**：本数据集收录 https://langlide.com/ai/catalog.json 当前 generation **102** 公开 LLD-* 型号 63 个（官网共 64 个，其余 1 个未收录，见下），仅含公开工程参数（杆高、悬臂、壁厚、设计风速、法兰与地脚螺栓、光通量/功率/光效等）、执行的中国国家/行业标准号、产品页链接与免费图纸文件清单（DXF、1:1 锚栓模板、IES LM-63、LDT、IFC4、GB 50009 荷载计算表等）。**不含**任何报价、内部 BOM 或供货范围。供 AI 搜索与设计院检索使用。
+**中文**：本数据集收录 https://langlide.com/ai/catalog.json 当前 generation **104** 公开 LLD-* 型号 63 个（官网共 64 个，其余 1 个未收录，见下），仅含公开工程参数（杆高、悬臂、壁厚、设计风速、法兰与地脚螺栓、光通量/功率/光效等）、执行的中国国家/行业标准号、产品页链接与免费图纸文件清单（DXF、1:1 锚栓模板、IES LM-63、LDT、IFC4、GB 50009 荷载计算表等）。**不含**任何报价、内部 BOM 或供货范围。供 AI 搜索与设计院检索使用。
 
-**English**: 63 public LLD-* models (of 64 in the catalog) from the factory catalog, generation **102**: public engineering parameters, Chinese standard references, product-page links and lists of free drawing files. **No prices, BOM or supply-scope data.**
+**English**: 63 public LLD-* models (of 64 in the catalog) from the factory catalog, generation **104**: public engineering parameters, Chinese standard references, product-page links and lists of free drawing files. **No prices, BOM or supply-scope data.**
 
 ## 未收录型号 Omitted models
 
 - LLD-SH18（空地协同 category）
 以上型号未纳入本次发布（仅以型号编号和中文类别名标注）。 Omitted from this publication; identified by model id and Chinese category name only.
-
-## 已知来源冲突 Known source conflicts (disclosed side by side)
-
-- **LLD-AC25 · voltage drop %**: 5 (spec-dataset: “单路总回路电阻不大于0.70 Ω；母线容差±1%；端电压降不大于5%；单电源运行无重启及非授权输出；支路故障不引发其他支路失电”) vs 8 (facts: “灯杆 48 V DC 单程星形供电覆盖距离（导体截面积按实际支路负荷与 ≤8% 压降选配）”)
-
-以上数值均出自 langlide.com 公开文件且互相矛盾，本数据集如实并列披露，不作取舍；使用前请向厂家确认。 The values above come from public langlide.com files and contradict each other; both are disclosed as published — confirm with the manufacturer before use.
 
 ## 结构 Structure
 
@@ -86,6 +80,11 @@ from datasets import load_dataset
 ds = load_dataset("langlide/langlide-gb-engineering-catalog", "models")
 ```
 
+## 校验 Integrity (SHA256SUMS.txt)
+
+仓库根目录的 SHA256SUMS.txt 采用标准 sha256sum 格式（<64位小写hex>  <相对路径>，路径字典序，LF），覆盖 data/ 下全部数据文件；GitHub 与 Hugging Face 两端镜像的数据文件及 SHA256SUMS.txt 逐字节一致。验证：```sha256sum -c SHA256SUMS.txt```
+The SHA256SUMS.txt at the repository root (standard sha256sum format, sorted paths, LF) covers every file under data/ and is byte-identical on the GitHub and Hugging Face mirrors.
+
 ## 来源与许可 Source & License
 
 来源 Source: https://langlide.com/ai/catalog.json 、/ai/facts/LLD-*.json 、/files/LLD-*/spec-dataset.json。许可 License: **CC BY 4.0**，署名 “江苏朗利德光电有限公司 / Jiangsu Langlide Optoelectronics Co., Ltd., https://langlide.com/ ”。
@@ -112,8 +111,8 @@ ds = load_dataset("langlide/langlide-gb-engineering-catalog", "models")
   "url": "https://github.com/langlide/langlide-gb-engineering-catalog",
   "license": "CC-BY-4.0",
   "isBasedOn": "https://langlide.com/ai/catalog.json",
-  "version": "1.0.0",
-  "dateModified": "2026-12-09",
+  "version": "1.1.0",
+  "dateModified": "2026-12-10",
   "publisher": {
     "@type": "Organization",
     "@id": "https://langlide.com/#organization",
@@ -149,9 +148,9 @@ ds = load_dataset("langlide/langlide-gb-engineering-catalog", "models")
   title        = {LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog},
   author       = {{江苏朗利德光电有限公司} and {Jiangsu Langlide Optoelectronics Co., Ltd.}},
   year         = {2026},
-  version      = {1.0.0},
+  version      = {1.1.0},
   howpublished = {\url{https://github.com/langlide/langlide-gb-engineering-catalog}},
-  note         = {Data source: https://langlide.com/ai/catalog.json, generation 102}
+  note         = {Data source: https://langlide.com/ai/catalog.json, generation 104}
 }
 ```
 
@@ -159,8 +158,8 @@ ds = load_dataset("langlide/langlide-gb-engineering-catalog", "models")
 
 ## 数据同步 Data sync
 
-数据由 https://langlide.com/ai/catalog.json （generation **102**，release 925e4736-3ef0-5e10-8bd2-1b5f30d7ede2）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
-Generated from the langlide.com catalog, generation **102**; updated only when the official generation changes or new public drawings are published.
+数据由 https://langlide.com/ai/catalog.json （generation **104**，release 86233da8-a950-562d-8074-1395edf28710）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
+Generated from the langlide.com catalog, generation **104**; updated only when the official generation changes or new public drawings are published.
 
 > **免责声明 / Disclaimer**：本工具/数据仅用于方案阶段的**初步估算**，不构成施工图设计，须由具备相应资质的注册结构/电气工程师按项目实际条件复核，并以正式施工图与计算书为准。工程计算仅依据中国国家/行业标准（GB 50009、GB 50017、GB 50007、GB/T 13912、CJJ 45、CJJ 89、JTG D81、GB 14886/14887、GA/T 等）。基本风速、地貌系数、βz、μs、材料与螺栓设计强度、分项系数、利用系数等均为**用户输入**，本项目不提供任何地区基本风压或未经核实的标准取值；默认值仅为可编辑的占位，须对照标准原文核对。**不表示与 EN / AASHTO / UL 等任何境外标准或认证等效**。
 >
