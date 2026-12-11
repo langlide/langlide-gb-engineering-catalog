@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.2 - 2026-12-11
+
+- Sync to langlide.com catalog generation 105 (R105); 5 new public models synced: LLD-HM27, LLD-PW24, LLD-SS26, LLD-ST23, LLD-TS25 (68 public models in total); no models removed or changed. The airborne-ground-coordination model LLD-SH18 stays excluded from every published output.
+- Dataset metadata version bumped to 1.1.2 (.zenodo.json, CITATION.cff, dataset card, Hugging Face title). This update is not archived on Zenodo (main branch only, no GitHub Release).
+
 ## v1.1.1 - 2026-12-10
 
 - Metadata-only update: added .zenodo.json (Zenodo metadata, version 1.1.1) and a Zenodo section in the dataset card; CITATION.cff and the dataset card / HF title now say v1.1.1.
