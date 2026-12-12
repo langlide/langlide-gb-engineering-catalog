@@ -3,7 +3,7 @@ license: cc-by-4.0
 language:
 - zh
 - en
-pretty_name: LANGLIDE GB Engineering Catalog v1.1.2
+pretty_name: LANGLIDE GB Engineering Catalog v1.1.3
 size_categories:
 - n<1K
 tags:
@@ -29,17 +29,17 @@ configs:
     path: data/facts.parquet
 ---
 
-# LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog v1.1.2
+# LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog v1.1.3
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25036639.svg)](https://doi.org/10.5281/zenodo.25036639)
 
 > Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive
 
-**Version: v1.1.2** · Data: langlide.com catalog generation 105
+**Version: v1.1.3** · Data: langlide.com catalog generation 106
 
-**中文**：本数据集收录 https://langlide.com/ai/catalog.json 当前 generation **105** 公开 LLD-* 型号 68 个（官网共 69 个，其余 1 个未收录，见下），仅含公开工程参数（杆高、悬臂、壁厚、设计风速、法兰与地脚螺栓、光通量/功率/光效等）、执行的中国国家/行业标准号、产品页链接与免费图纸文件清单（DXF、1:1 锚栓模板、IES LM-63、LDT、IFC4、GB 50009 荷载计算表等）。**不含**任何报价、内部 BOM 或供货范围。供 AI 搜索与设计院检索使用。
+**中文**：本数据集收录 https://langlide.com/ai/catalog.json 当前 generation **106** 公开 LLD-* 型号 73 个（官网共 74 个，其余 1 个未收录，见下），仅含公开工程参数（杆高、悬臂、壁厚、设计风速、法兰与地脚螺栓、光通量/功率/光效等）、执行的中国国家/行业标准号、产品页链接与免费图纸文件清单（DXF、1:1 锚栓模板、IES LM-63、LDT、IFC4、GB 50009 荷载计算表等）。**不含**任何报价、内部 BOM 或供货范围。供 AI 搜索与设计院检索使用。
 
-**English**: 68 public LLD-* models (of 69 in the catalog) from the factory catalog, generation **105**: public engineering parameters, Chinese standard references, product-page links and lists of free drawing files. **No prices, BOM or supply-scope data.**
+**English**: 73 public LLD-* models (of 74 in the catalog) from the factory catalog, generation **106**: public engineering parameters, Chinese standard references, product-page links and lists of free drawing files. **No prices, BOM or supply-scope data.**
 
 ## 未收录型号 Omitted models
 
@@ -58,16 +58,16 @@ configs:
 | lighting / smart-light | 5 | LLD-SL08, LLD-SL21, LLD-SL22, LLD-SL23, LLD-SL24 |
 | lighting / high-mast | 5 | LLD-HM25, LLD-HM22, LLD-HM24, LLD-HM26, LLD-HM27 |
 | lighting / split-solar | 5 | LLD-SP08, LLD-SS23, LLD-SS24, LLD-SS25, LLD-SS26 |
-| lighting / integrated-solar | 4 | LLD-IN06, LLD-IS24, LLD-IS25, LLD-IS26 |
-| lighting / garden-light | 4 | LLD-CY04, LLD-GL23, LLD-GL24, LLD-GL25 |
-| infrastructure / telecom-tower | 5 | LLD-TC18, LLD-TC21, LLD-TC22, LLD-TC23, LLD-TC24 |
+| lighting / integrated-solar | 5 | LLD-IN06, LLD-IS24, LLD-IS25, LLD-IS26, LLD-IS27 |
+| lighting / garden-light | 5 | LLD-CY04, LLD-GL23, LLD-GL24, LLD-GL25, LLD-GL26 |
+| infrastructure / telecom-tower | 6 | LLD-TC18, LLD-TC21, LLD-TC22, LLD-TC23, LLD-TC24, LLD-TC25 |
 | infrastructure / power-tower | 5 | LLD-PW12, LLD-PW21, LLD-PW22, LLD-PW23, LLD-PW24 |
 | traffic / monitor-pole | 5 | LLD-SV06, LLD-MP22, LLD-MP23, LLD-MP24, LLD-MP25 |
 | traffic / traffic-light | 5 | LLD-SG30, LLD-TL24, LLD-TL25, LLD-TL26, LLD-TL27 |
 | traffic / traffic-sign | 5 | LLD-TS12, LLD-TS22, LLD-TS23, LLD-TS24, LLD-TS25 |
 | traffic / sign-pole | 5 | LLD-ST06, LLD-SP23, LLD-ST21, LLD-ST22, LLD-ST23 |
-| traffic / signal-pole | 4 | LLD-GP07, LLD-GP21, LLD-GP22, LLD-SG24 |
-| traffic / enforcement-pole | 4 | LLD-EP96, LLD-EP25, LLD-EP26, LLD-EP27 |
+| traffic / signal-pole | 5 | LLD-GP07, LLD-GP21, LLD-GP22, LLD-GP23, LLD-SG24 |
+| traffic / enforcement-pole | 5 | LLD-EP96, LLD-EP25, LLD-EP26, LLD-EP27, LLD-EP28 |
 | enforcement / ai-capture | 5 | LLD-TR04, LLD-AC23, LLD-AC24, LLD-AC25, LLD-AC26 |
 | coordination / pv-energy-poles | 2 | LLD-CG06, LLD-OM06 |
 
@@ -84,9 +84,9 @@ ds = load_dataset("langlide/langlide-gb-engineering-catalog", "models")
 
 ## Zenodo 归档 Zenodo archive
 
-**中文**：本数据集计划通过 Zenodo 归档并分配 DOI。仓库根目录的 .zenodo.json 按 Zenodo 元数据格式记录版本 1.1.2、发布方（Jiangsu Langlide Optoelectronics Co., Ltd.）、许可 CC BY 4.0，以及两个关联链接：langlide.com 资源页（isDocumentedBy）与 Hugging Face 镜像（isIdenticalTo）。DOI 徽章位置已在标题下方预留，取得总 Concept DOI 后再补上。
+**中文**：本数据集计划通过 Zenodo 归档并分配 DOI。仓库根目录的 .zenodo.json 按 Zenodo 元数据格式记录版本 1.1.3、发布方（Jiangsu Langlide Optoelectronics Co., Ltd.）、许可 CC BY 4.0，以及两个关联链接：langlide.com 资源页（isDocumentedBy）与 Hugging Face 镜像（isIdenticalTo）。DOI 徽章位置已在标题下方预留，取得总 Concept DOI 后再补上。
 
-**English**: This dataset is prepared for archiving on Zenodo with a DOI. The .zenodo.json file at the repository root records version 1.1.2, the publisher (Jiangsu Langlide Optoelectronics Co., Ltd.), the CC BY 4.0 license and two related links: the langlide.com resources page (isDocumentedBy) and the Hugging Face mirror (isIdenticalTo). A place for the DOI badge is reserved below the title; it will be filled in once the concept DOI is assigned.
+**English**: This dataset is prepared for archiving on Zenodo with a DOI. The .zenodo.json file at the repository root records version 1.1.3, the publisher (Jiangsu Langlide Optoelectronics Co., Ltd.), the CC BY 4.0 license and two related links: the langlide.com resources page (isDocumentedBy) and the Hugging Face mirror (isIdenticalTo). A place for the DOI badge is reserved below the title; it will be filled in once the concept DOI is assigned.
 
 ## 校验 Integrity (SHA256SUMS.txt)
 
@@ -119,8 +119,8 @@ The SHA256SUMS.txt at the repository root (standard sha256sum format, sorted pat
   "url": "https://github.com/langlide/langlide-gb-engineering-catalog",
   "license": "CC-BY-4.0",
   "isBasedOn": "https://langlide.com/ai/catalog.json",
-  "version": "1.1.2",
-  "dateModified": "2026-12-11",
+  "version": "1.1.3",
+  "dateModified": "2026-12-12",
   "publisher": {
     "@type": "Organization",
     "@id": "https://langlide.com/#organization",
@@ -156,9 +156,9 @@ The SHA256SUMS.txt at the repository root (standard sha256sum format, sorted pat
   title        = {LANGLIDE 国标工程产品目录数据集 / LANGLIDE GB Engineering Catalog},
   author       = {{江苏朗利德光电有限公司} and {Jiangsu Langlide Optoelectronics Co., Ltd.}},
   year         = {2026},
-  version      = {1.1.2},
+  version      = {1.1.3},
   howpublished = {\url{https://github.com/langlide/langlide-gb-engineering-catalog}},
-  note         = {Data source: https://langlide.com/ai/catalog.json, generation 105}
+  note         = {Data source: https://langlide.com/ai/catalog.json, generation 106}
 }
 ```
 
@@ -166,8 +166,8 @@ The SHA256SUMS.txt at the repository root (standard sha256sum format, sorted pat
 
 ## 数据同步 Data sync
 
-数据由 https://langlide.com/ai/catalog.json （generation **105**，release d3d876cb-3217-5197-8da8-4388284f0b6f）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
-Generated from the langlide.com catalog, generation **105**; updated only when the official generation changes or new public drawings are published.
+数据由 https://langlide.com/ai/catalog.json （generation **106**，release 6e72cde0-66e8-56f9-8a22-12486148b300）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
+Generated from the langlide.com catalog, generation **106**; updated only when the official generation changes or new public drawings are published.
 
 > **免责声明 / Disclaimer**：本工具/数据仅用于方案阶段的**初步估算**，不构成施工图设计，须由具备相应资质的注册结构/电气工程师按项目实际条件复核，并以正式施工图与计算书为准。工程计算仅依据中国国家/行业标准（GB 50009、GB 50017、GB 50007、GB/T 13912、CJJ 45、CJJ 89、JTG D81、GB 14886/14887、GA/T 等）。基本风速、地貌系数、βz、μs、材料与螺栓设计强度、分项系数、利用系数等均为**用户输入**，本项目不提供任何地区基本风压或未经核实的标准取值；默认值仅为可编辑的占位，须对照标准原文核对。**不表示与 EN / AASHTO / UL 等任何境外标准或认证等效**。
 >
