@@ -1,9 +1,13 @@
 # Changelog
 
+## v1.1.6 - 2026-12-15
+
+- Sync to langlide.com catalog generation 110 (R110); 4 new public models synced: LLD-HM29, LLD-SL26, LLD-SS28, LLD-ST24 (86 public models in total); no models removed or changed.
+- Dataset metadata version bumped to 1.1.6 (.zenodo.json, CITATION.cff, dataset card, Hugging Face title). This update is not archived on Zenodo (main branch only, no GitHub Release).
+
 ## v1.1.5 - 2026-12-14
 
-- Sync to langlide.com catalog generation 109 (R109; generation 108 was skipped); 5 new public models synced: LLD-IS28, LLD-MP26, LLD-PW25, LLD-TC26, LLD-TS26 (82 public models in total); no models removed or changed. The airborne-ground-coordination model LLD-SH18 stays excluded from every published output.
-- Dataset metadata version bumped to 1.1.5 (.zenodo.json, CITATION.cff, dataset card, Hugging Face title). This update is not archived on Zenodo (main branch only, no GitHub Release).
+- Sync to catalog generation 109 (R109; generation 108 was skipped); 5 new public models synced: LLD-IS28, LLD-MP26, LLD-PW25, LLD-TC26, LLD-TS26 (82 public models in total). Main branch only, not archived on Zenodo.
 
 ## v1.1.4 - 2026-12-13
 
