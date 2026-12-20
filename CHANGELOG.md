@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.11 - 2026-12-20
+
+- Sync to langlide.com catalog generation 116 (R116); 5 new public models synced: LLD-GL28, LLD-GP25, LLD-IS31, LLD-PW28, LLD-TC29 (112 public models in total); no models removed or changed.
+- Dataset metadata version bumped to 1.1.11 (.zenodo.json, CITATION.cff, dataset card, Hugging Face title). Not yet archived (main branch only, no tag or GitHub Release).
+
 ## v1.1.10 - 2026-12-19
 
 - Sync to langlide.com catalog generation 115 (R115); 5 new public models synced: LLD-HM31, LLD-SL28, LLD-SS30, LLD-ST25, LLD-TL29 (107 public models in total); no models removed or changed.
